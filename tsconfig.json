@@ -10,7 +10,10 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
+    "module": "preserve",
+    "paths": {
+      "@mi-eps/shared": ["./projects/shared/src/public-api.ts"]
+    }
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
@@ -20,10 +23,22 @@
   "files": [],
   "references": [
     {
-      "path": "./tsconfig.app.json"
+      "path": "./projects/shell/tsconfig.app.json"
     },
     {
-      "path": "./tsconfig.spec.json"
+      "path": "./projects/shell/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/mf-citas/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/mf-citas/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/mf-autorizaciones/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/mf-autorizaciones/tsconfig.spec.json"
     }
   ]
 }

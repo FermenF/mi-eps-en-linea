@@ -1,0 +1,4 @@
+{
+  "mf-citas": "http://localhost:4201/remoteEntry.json",
+  "mf-autorizaciones": "http://localhost:4202/remoteEntry.json"
+}
